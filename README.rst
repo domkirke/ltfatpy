@@ -1,3 +1,5 @@
+**This package is an updated version of the original ltfatpy package**
+
 The **ltfatpy** package is a partial Python port of the
 `Large Time/Frequency Analysis Toolbox (LTFAT)
 <http://ltfat.sourceforge.net/>`_, a MATLAB®/Octave toolbox for working with
