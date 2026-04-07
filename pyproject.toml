@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel", "numpy>=1.25", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = 'ltfatpy'
+dynamic = ["version", "dependencies"]
+requires-python = '>=3.10'
+
+readme = {file = "README.rst", content-type = "text/x-rst"}
+description = 'The Large Time-Frequency Toolbox (LTFAT) in Python'
+
+
+
+authors = [
+    {name = "Florent Jaillet"},
+    {name = "Denis Arrivault"},
+    {name = "Valentin Emiya", email = 'valentin.emiya@lis-lab.fr'}]
+
+classifiers=['Development Status :: 5 - Production/Stable',
+    'Intended Audience :: Science/Research',
+    'Intended Audience :: End Users/Desktop',
+    'Intended Audience :: Developers',
+    'Natural Language :: English',
+    'Operating System :: MacOS :: MacOS X',
+    'Operating System :: POSIX :: Linux',
+    'Programming Language :: C',
+    'Programming Language :: Python :: 3.10',
+    'Programming Language :: Python :: 3.11',
+    'Programming Language :: Python :: 3.12',
+    'Programming Language :: Python :: 3.13',
+    'Topic :: Scientific/Engineering :: Mathematics',
+    'Topic :: Scientific/Engineering'
+]
+
+[project.optional-dependencies]
+test = ['pytest', 'coverage']
+doc = ["sphinx", "numpydoc", "sphinx_gallery", "matplotlib", "sphinx_rtd_theme"]
+
+
+[project.urls]
+"Sources" =  "https://gitlab.lis-lab.fr/dev/ltfatpy"
+Documentation  = "https://dev.pages.lis-lab.fr/ltfatpy"
+"Bug Tracker" = "https://gitlab.lis-lab.fr/dev/ltfatpy/-/issues"
+
+
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

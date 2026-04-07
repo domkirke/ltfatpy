@@ -1,0 +1,17 @@
+recursive-include ltfat_C_kernel *.c *.h *.txt
+recursive-include ltfatpy/comp *.c *.pyx
+recursive-include doc *.rst *.py *.png *.bib
+prune ltfat_C_kernel/tests
+prune ltfat_C_kernel/lib
+#prune ltfatpy/tests
+graft cmake-modules
+include *.txt
+include VERSION
+include LICENSE.rst
+include *.rst
+exclude tests_results.txt
+exclude copyright*
+include pyproject.toml
+include requirements.txt
+include setup.py
+include setup.cfg
